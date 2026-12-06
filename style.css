@@ -2,5 +2,43 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background-color: #ffeac3;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+a:hover {
+  transform: scale(1.06);
+}
+
+.main-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 8px;
+  background-color: #8c6b3e;
+  border-radius: 0 0 24px 24px;
+}
+
+.main-title {
+  color: #ffffff;
+}
+
+.github-link {
+  display: flex;
+  align-items: center;
+  color: #0f0f3a;
+  font-size: clamp(1rem, 1.3vw + 1.1rem, 2rem);
 }
