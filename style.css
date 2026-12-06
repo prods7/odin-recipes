@@ -19,7 +19,9 @@ a {
 }
 
 a:hover {
-  transform: scale(1.06);
+  transform:
+    scale(1.01)
+    translateY(2px);
 }
 
 .main-header {
@@ -41,4 +43,23 @@ a:hover {
   align-items: center;
   color: #0f0f3a;
   font-size: clamp(1rem, 1.3vw + 1.1rem, 2rem);
+}
+
+.main-content {
+  background-color: #ffecc7;
+  padding: 20px;
+}
+
+.recipes-list {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 8px;
+  background-color: #efe0c3;
+  border-radius: 24px;
+  font-size: clamp(1.3rem, 2.3vw, 3rem);
+}
+
+.recipes-list a {
+  color: #8c6b3e;
 }
